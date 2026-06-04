@@ -1,4 +1,9 @@
-import { Customer, Campaign, MetricPoint } from './types';
+import {
+  Customer,
+  Campaign,
+  MetricPoint,
+  DashboardSummary
+} from './types';
 
 export const mockCustomers: Customer[] = [
   {
